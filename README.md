@@ -127,6 +127,11 @@ subplot(3,2,6); plot(t,dm6); title("Recovered Signal 6");
 
 ## TABULATION
 
+![WhatsApp Image 2025-11-29 at 14 05 54_11a81a03](https://github.com/user-attachments/assets/717815fc-8247-464a-9537-e09a0bd8226b)
+![WhatsApp Image 2025-11-29 at 14 05 54_6c6784aa](https://github.com/user-attachments/assets/71672f8c-004c-4597-89b2-c73bbcc29996)
+
 
 ## RESULT
 Frequency Division Multiplexing (FDM) using Scilab and observe the multiplexing and demultiplexing of multiple message signals transmitted over different carrier frequencies is stimulated.
+
+
